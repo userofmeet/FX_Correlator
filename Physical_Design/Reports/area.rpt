@@ -1,0 +1,7 @@
+    Hinst Name                                  Module Name          Inst Count           Total Area
+-------------------------------------------------------------------------------------------------
+fx_correlator_top                                                         93019           595807.560
+  g_fft[0].u_fft_g_stage[1].u_stage_g_mult.u_rom twiddle_rom                 103              209.880
+  g_fft[1].u_fft_g_stage[1].u_stage_g_mult.u_rom twiddle_rom_5326            104              217.800
+  g_fft[2].u_fft_g_stage[1].u_stage_g_mult.u_rom twiddle_rom_5325            104              210.960
+  g_fft[3].u_fft_g_stage[1].u_stage_g_mult.u_rom twiddle_rom_5324            101              207.720

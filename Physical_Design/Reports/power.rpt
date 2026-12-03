@@ -1,0 +1,98 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 23.17-s090_1 (64bit) 02/09/2026 15:45 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Nov-22 03:43:19 (2026-Nov-21 22:13:19 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: fx_correlator_top
+*
+*	Liberty Libraries used: 
+*	        WORST_CASE: /vlsi/pdk/course_pdk/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/timing_power_noise/CCS/tcbn65gplus_200a/tcbn65gpluswc_ccs.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:        0.9 
+*
+*       Power View : WORST_CASE
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile physical_design/power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:      112.84355235 	   81.2579%
+Total Switching Power:      21.10410406 	   15.1969%
+Total Leakage Power:         4.92325669 	    3.5452%
+Total Power:               138.87091310 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         94.19       1.997       2.475       98.66       71.04 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Physical-Only                          0           0      0.3581      0.3581      0.2579 
+Combinational                      15.15       8.094       1.992       25.24       18.17 
+Clock (Combinational)              3.504       11.01     0.09826       14.62       10.52 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                              112.8        21.1       4.923       138.9         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                       0.9      112.8        21.1       4.923       138.9         100 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+clk                                3.504       11.01     0.09826       14.62       10.52 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)       3.504       11.01     0.09826       14.62       10.52 
+-----------------------------------------------------------------------------------------
+Clock: clk
+Clock Period: 0.004000 usec 
+Clock Toggle Rate:   500.0000 Mhz 
+Clock Static Probability:  0.5000
+
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:       CTS_ccl_a_buf_00381 (CKBD16):          0.03489 
+*                Highest Leakage Power:      add_196_52_I13_g1877 (FA1D4):        0.0002634 
+*          Total Cap:      5.76791e-10 F
+*          Total instances in design: 118311
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap: 25292
+-----------------------------------------------------------------------------------------
+
